@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Receiver App</string>
+    <string name="nfc_aid_description">WiFi Direct NFC Pairing</string>
+</resources>
